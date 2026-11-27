@@ -1,12 +1,13 @@
 class RemoteDataServiceConfig {
   const RemoteDataServiceConfig({
     required this.recommendationsUrl,
-    this.requestTimeout = const Duration(seconds: 15),
+    required this.requestTimeout,
     required this.schemaVersion,
   });
 
-  static const RemoteDataServiceConfig defaults = RemoteDataServiceConfig(
+  static const defaults = RemoteDataServiceConfig(
     recommendationsUrl: 'https://csertant.github.io/fama-config/sources.json',
+    requestTimeout: Duration(seconds: 15),
     schemaVersion: 1,
   );
 

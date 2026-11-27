@@ -1,7 +1,9 @@
 class RssServiceConfig {
-  const RssServiceConfig({this.requestTimeout = const Duration(seconds: 15)});
+  const RssServiceConfig({required this.requestTimeout});
 
-  static const RssServiceConfig defaults = RssServiceConfig();
+  static const defaults = RssServiceConfig(
+    requestTimeout: Duration(seconds: 15),
+  );
 
   final Duration requestTimeout;
 }
