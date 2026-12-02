@@ -2,13 +2,21 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.5.1] - 2026-12-02
+
+### Miscellaneous
+
+- Some further housekeeping and refactoring.
+- Bump android toolchain AGP and Gradle Wrapper versions.
+- Bump dependencies to latest versions.
+
 ## [1.5.0] - 2026-11-04
 
 ### Added
 
 - Added a category option for local news.
 
-### Fixed
+### Miscellaneous
 
 - Some housekeeping and refactoring of the codebase to improve maintainability and future-proofing.
 
