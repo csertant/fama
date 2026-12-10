@@ -9,7 +9,7 @@ environment:
   sdk: ^3.13.1
 
 dependencies:
-  cached_network_image_ce: ^4.13.2
+  cached_network_image_ce: ^4.14.0
   connectivity_plus: ^7.3.2
   drift: ^2.35.4
   drift_flutter: ^0.3.1
