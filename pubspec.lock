@@ -109,10 +109,10 @@ packages:
     dependency: "direct main"
     description:
       name: cached_network_image_ce
-      sha256: "16c40ba3837a3af432c85fd0f70dfcd5f73c7d7c195d485f9866d29f886057d8"
+      sha256: bcc90ea04e6a84bfd329f4b069aefe1eb116b9199305179693231ecf53ceb6e5
       url: "https://pub.dev"
     source: hosted
-    version: "4.13.2"
+    version: "4.14.0"
   cached_network_image_platform_interface_ce:
     dependency: transitive
     description:
