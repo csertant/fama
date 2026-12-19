@@ -244,10 +244,12 @@ class ExploreViewModel extends ChangeNotifier {
   }
 
   @override
-  Future<void> dispose() async {
+  void dispose() {
     _sessionManager.removeListener(_onSessionChanged);
     _connectivityService.removeListener(_onConnectivityChanged);
-    await _sourcesSubscription?.cancel();
+    unawaited(_sourcesSubscription?.cancel());
+    load.dispose();
+    subscribeToSource.dispose();
     super.dispose();
   }
 }

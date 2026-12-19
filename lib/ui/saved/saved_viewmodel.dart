@@ -132,9 +132,12 @@ class SavedViewModel extends ChangeNotifier with ArticleFilterMixin {
   }
 
   @override
-  Future<void> dispose() async {
+  void dispose() {
     _sessionManager.removeListener(_onSessionChanged);
-    await _savedArticlesSubscription?.cancel();
+    unawaited(_savedArticlesSubscription?.cancel());
+    load.dispose();
+    markAsUnsaved.dispose();
+    markAsRead.dispose();
     super.dispose();
   }
 }

@@ -24,6 +24,12 @@ class _AppState extends State<App> {
   }
 
   @override
+  void dispose() {
+    _router.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     final appSettings = context.watch<SettingsRepository>().appSettings;
     return MaterialApp.router(

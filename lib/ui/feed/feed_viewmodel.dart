@@ -147,9 +147,12 @@ class FeedViewModel extends ChangeNotifier with ArticleFilterMixin {
   }
 
   @override
-  Future<void> dispose() async {
+  void dispose() {
     _sessionManager.removeListener(_onSessionChanged);
-    await _articlesSubscription?.cancel();
+    unawaited(_articlesSubscription?.cancel());
+    load.dispose();
+    markAsSaved.dispose();
+    markAsRead.dispose();
     super.dispose();
   }
 }

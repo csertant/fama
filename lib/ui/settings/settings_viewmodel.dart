@@ -160,10 +160,18 @@ class SettingsViewModel extends ChangeNotifier {
   }
 
   @override
-  Future<void> dispose() async {
+  void dispose() {
     _settingsRepository.removeListener(notifyListeners);
     _sessionManager.removeListener(notifyListeners);
-    await _profilesSubscription.cancel();
+    unawaited(_profilesSubscription.cancel());
+    load.dispose();
+    updateTheme.dispose();
+    updateLanguage.dispose();
+    createProfile.dispose();
+    modifyProfile.dispose();
+    removeProfile.dispose();
+    switchProfile.dispose();
+    removeArticles.dispose();
     super.dispose();
   }
 }

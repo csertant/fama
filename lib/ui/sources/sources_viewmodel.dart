@@ -83,9 +83,11 @@ class SourcesViewModel extends ChangeNotifier {
   }
 
   @override
-  Future<void> dispose() async {
+  void dispose() {
     _sessionManager.removeListener(_onSessionChanged);
-    await _sourcesSubscription?.cancel();
+    unawaited(_sourcesSubscription?.cancel());
+    load.dispose();
+    removeSource.dispose();
     super.dispose();
   }
 }
